@@ -1,1 +1,4 @@
 /examples/httpaltsvc/tor-data
+
+/target/
+Cargo.lock

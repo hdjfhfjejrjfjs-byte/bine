@@ -1,0 +1,23 @@
+[package]
+name = "bine"
+version = "0.1.0"
+edition = "2024"
+description = "Dual-engine pure-Rust Tor outbound and controller (embedded arti-client + Tor ControlPort)"
+license = "MIT"
+
+[dependencies]
+sing = { git = "https://github.com/hdjfhfjejrjfjs-byte/sing.git", branch = "v5" }
+arti-client = { version = "0.48", default-features = false, features = ["tokio", "rustls", "onion-service-client", "bridge-client"] }
+tor-rtcompat = { version = "0.48", default-features = false, features = ["tokio", "rustls"] }
+tokio = { version = "1.43", features = ["full"] }
+tokio-util = { version = "0.7", features = ["compat"] }
+futures = "0.3"
+async-trait = "0.1"
+hmac = "0.12"
+sha2 = "0.10"
+subtle = "2.6"
+hex = "0.4"
+rand = "0.8"
+parking_lot = "0.12"
+thiserror = "2.0"
+tracing = "0.1"
